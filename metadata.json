@@ -1,0 +1,6 @@
+{
+  "name": "PetalDesk — Client Management System",
+  "description": "A pastel, client-side Client Management System for managing clients, projects, payments, follow-ups, and analytics with LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
